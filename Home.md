@@ -2,9 +2,12 @@ Welcome to the Vue.js-Learning wiki!
 
 Concepts learned:
 
-1. Creating an instance of Vue using `Vue.createApp()`
+1. Creating an instance of Vue using `Vue.createApp().mount('#idOfHtmlTag')`
 2. The `data()` method
 3. The `methods:` property
 4. v-bind
 5. Interpolation
 6. v-html
+7. v-on
+8. Exploring Event Modifiers: avoid page reload: <form v-on:submit.prevent=''
+9. `v-model:` - two-way binding
