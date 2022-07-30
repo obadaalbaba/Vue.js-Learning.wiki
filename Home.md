@@ -11,3 +11,8 @@ Concepts learned:
 7. v-on
 8. Exploring Event Modifiers: avoid page reload: <form v-on:submit.prevent=''
 9. `v-model:` - two-way binding
+10. `computed:`
+11. watchers
+12. `@` equals to `v-on`
+13. `:` equals to `v-bind`
+14. dynamic styling. :class{someStyleName: isTrue}
