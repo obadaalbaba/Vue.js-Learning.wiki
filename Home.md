@@ -16,3 +16,7 @@ Concepts learned:
 12. `@` equals to `v-on`
 13. `:` equals to `v-bind`
 14. dynamic styling. :class{someStyleName: isTrue}
+
+section 3:
+1. v-if
+2. @click.stop
