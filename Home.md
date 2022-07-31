@@ -20,3 +20,6 @@ Concepts learned:
 section 3:
 1. v-if
 2. @click.stop
+
+section5:
+1. `ref="customID"` ,  `this.message = this.$refs.customID.value`
