@@ -23,3 +23,6 @@ section 3:
 
 section5:
 1. `ref="customID"` ,  `this.message = this.$refs.customID.value`
+
+
+`v-slot`
