@@ -30,4 +30,4 @@ section5:
 scoped slots
 
 
-![image](https://user-images.githubusercontent.com/64380720/182487820-82c14988-2998-4972-9329-3cb6f0170a23.png)
+https://i.gifer.com/13Q2.gif
