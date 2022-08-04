@@ -1,6 +1,6 @@
-Goal: create vue instance and use it to render the same html
+## Goal: create vue instance and use it to render the same html
 
-*Prerequisites: 
+### *Prerequisites: 
 -basic html, css, & javascript
 -create a Vue project setup:  [How to (Link)](https://cli.vuejs.org/guide/creating-a-project.html)
 
